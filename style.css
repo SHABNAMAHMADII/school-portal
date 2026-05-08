@@ -1,0 +1,334 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    background: #f5f0f0;
+    color: #1a2a4f;
+}
+
+.navbar {
+    background: #1a2a4f;
+    color: white;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.nav-brand {
+    font-size: 1.3rem;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 1.5rem;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    transition: all 0.3s;
+}
+
+.nav-links a:hover, .nav-links a.active {
+    background: #8b0000;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 2rem auto;
+    padding: 0 1.5rem;
+}
+
+.hero {
+    background: #1a2a4f;
+    color: white;
+    text-align: center;
+    padding: 2.5rem;
+    border-radius: 15px;
+    margin-bottom: 2rem;
+}
+
+.hero h1 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+.profile-card, .contact-panel, .status-update-panel, .add-course-form, .enrolled-students {
+    background: white;
+    border-radius: 12px;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+    border: 1px solid #ffd1dc;
+}
+
+.profile-header {
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+    flex-wrap: wrap;
+    padding-bottom: 1rem;
+    border-bottom: 2px solid #ffd1dc;
+    margin-bottom: 1rem;
+}
+
+.profile-info h3 {
+    font-size: 1.6rem;
+    color: #1a2a4f;
+}
+
+.status-badge {
+    display: inline-block;
+    padding: 0.2rem 0.8rem;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+.status-badge.active {
+    background: #1a2a4f;
+    color: white;
+}
+
+.status-badge.suspended {
+    background: #8b0000;
+    color: white;
+}
+
+.profile-details {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 0.8rem;
+}
+
+.detail-item {
+    background: #faf5f5;
+    padding: 0.6rem;
+    border-radius: 8px;
+}
+
+.form-group {
+    margin-bottom: 1rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.3rem;
+    font-weight: 600;
+    color: #1a2a4f;
+}
+
+.form-group input, .form-group select, .form-group textarea {
+    width: 100%;
+    padding: 0.6rem;
+    border: 1px solid #ffd1dc;
+    border-radius: 8px;
+    font-size: 1rem;
+}
+
+.btn {
+    padding: 0.6rem 1.2rem;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s;
+    font-weight: 600;
+}
+
+.btn-primary {
+    background: #1a2a4f;
+    color: white;
+}
+
+.btn-primary:hover {
+    background: #8b0000;
+}
+
+.btn-secondary {
+    background: #ffd1dc;
+    color: #1a2a4f;
+}
+
+.btn-danger {
+    background: #8b0000;
+    color: white;
+}
+
+.btn-small {
+    padding: 0.4rem 0.8rem;
+    font-size: 0.85rem;
+}
+
+.courses-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1.2rem;
+    margin: 1.5rem 0;
+}
+
+.course-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    border: 1px solid #ffd1dc;
+}
+
+.course-content {
+    padding: 1rem;
+}
+
+.course-title {
+    font-size: 1.2rem;
+    color: #1a2a4f;
+    margin-bottom: 0.3rem;
+}
+
+.course-instructor {
+    color: #666;
+    font-size: 0.85rem;
+}
+
+.course-grade {
+    display: inline-block;
+    background: #ffd1dc;
+    color: #1a2a4f;
+    padding: 0.2rem 0.5rem;
+    border-radius: 15px;
+    font-size: 0.7rem;
+    margin: 0.5rem 0;
+}
+
+.filter-section {
+    display: flex;
+    gap: 0.8rem;
+    justify-content: center;
+    margin-bottom: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.filter-btn {
+    padding: 0.4rem 1.2rem;
+    background: white;
+    border: 2px solid #1a2a4f;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+.filter-btn.active, .filter-btn:hover {
+    background: #1a2a4f;
+    color: white;
+}
+
+.welcome-message {
+    background: #1a2a4f;
+    color: white;
+    padding: 0.8rem;
+    border-radius: 8px;
+    margin: 0.8rem 0;
+    text-align: center;
+}
+
+.error-message {
+    background: #8b0000;
+    color: white;
+    padding: 0.6rem;
+    border-radius: 8px;
+    margin: 0.5rem 0;
+    text-align: center;
+}
+
+.contact-info {
+    background: #faf5f5;
+    padding: 0.8rem;
+    border-radius: 8px;
+    margin: 0.8rem 0;
+}
+
+.contact-buttons {
+    display: flex;
+    gap: 0.8rem;
+    flex-wrap: wrap;
+}
+
+.student-item {
+    background: #faf5f5;
+    padding: 0.6rem;
+    margin-bottom: 0.5rem;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.course-details-panel {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    max-width: 450px;
+    width: 90%;
+    background: white;
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    z-index: 1000;
+}
+
+.course-details-panel.hidden {
+    display: none;
+}
+
+.school-contact-info {
+    background: #1a2a4f;
+    color: white;
+    padding: 1.2rem;
+    border-radius: 12px;
+    margin-top: 1.5rem;
+    text-align: center;
+}
+
+footer {
+    text-align: center;
+    padding: 1rem;
+    background: #1a2a4f;
+    color: white;
+    margin-top: 2rem;
+}
+
+@media (max-width: 700px) {
+    .navbar {
+        flex-direction: column;
+        gap: 0.8rem;
+        text-align: center;
+    }
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .profile-header {
+        flex-direction: column;
+        text-align: center;
+    }
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+    .contact-buttons {
+        flex-direction: column;
+    }
+    .btn {
+        width: 100%;
+    }
+}

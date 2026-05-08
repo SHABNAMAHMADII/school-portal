@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rabia Balkhi | Student Profile</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-brand">📚 Rabia Balkhi Girls High School</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="profile.html" class="active">Profile</a></li>
+            <li><a href="courses.html">Courses</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <section class="profile-section">
+            <h2>👩‍🎓 Student Dashboard</h2>
+            
+            <div class="profile-card">
+                <div class="profile-header">
+                    <div class="profile-photo">
+                        <div style="width: 150px; height: 150px; background-color: #ffd1dc; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 70px;">
+                            🧕
+                        </div>
+                    </div>
+                    <div class="profile-info">
+                        <h3 id="student-name-display">Hasiba Nasiri</h3>
+                        <p class="student-status">Status: <span id="status-badge" class="status-badge active">Active</span></p>
+                    </div>
+                </div>
+                
+                <div class="profile-details">
+                    <div class="detail-item"><strong>Age:</strong> <span id="student-age-display">17</span></div>
+                    <div class="detail-item"><strong>Grade Level:</strong> <span id="student-grade-display">Grade 11</span></div>
+                    <div class="detail-item"><strong>Student ID:</strong> RBS-2020-001</div>
+                    <div class="detail-item"><strong>Enrollment Date:</strong> January 1, 2020</div>
+                </div>
+            </div>
+
+            <div class="contact-panel">
+                <h3>📞 Contact Information</h3>
+                <div id="contact-info" class="contact-info">
+                    <p>Click a button to show contact info</p>
+                </div>
+                <div class="contact-buttons">
+                    <button id="show-email-btn" class="btn btn-secondary">Show Email</button>
+                    <button id="show-phone-btn" class="btn btn-secondary">Show Phone</button>
+                    <button id="hide-contact-btn" class="btn btn-danger">Hide Info</button>
+                </div>
+            </div>
+
+            <div class="status-update-panel">
+                <h3>🔄 Update Student Status</h3>
+                <div class="form-group">
+                    <label for="new-status">Change Status To:</label>
+                    <select id="new-status">
+                        <option value="Active">Active</option>
+                        <option value="Suspended">Suspended</option>
+                        <option value="Graduated">Graduated</option>
+                        <option value="On Leave">On Leave</option>
+                    </select>
+                </div>
+                <button id="update-status-btn" class="btn btn-primary">Update Status</button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 1948 Rabia Balkhi Girls High School | District 3, Karte Char, Kabul, Afghanistan</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

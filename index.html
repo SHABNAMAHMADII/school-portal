@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rabia Balkhi Girls High School | Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-brand">📚 Rabia Balkhi Girls High School</div>
+        <ul class="nav-links">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="profile.html">Profile</a></li>
+            <li><a href="courses.html">Courses</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <section class="hero">
+            <h1>Welcome to Rabia Balkhi Girls High School</h1>
+            <p>Empowering girls through education since 1948</p>
+        </section>
+
+        <section class="enrollment-section">
+            <h2>📝 New Student Enrollment</h2>
+            <form id="enrollment-form" class="enrollment-form">
+                <div class="form-group">
+                    <label for="student-name">Full Name:</label>
+                    <input type="text" id="student-name" required>
+                </div>
+                <div class="form-group">
+                    <label for="student-age">Age:</label>
+                    <input type="number" id="student-age" min="5" max="18" required>
+                </div>
+                <div class="form-group">
+                    <label for="student-grade">Grade Level:</label>
+                    <select id="student-grade" required>
+                        <option value="">Select Grade</option>
+                        <option value="Grade 1">Grade 1</option>
+                        <option value="Grade 2">Grade 2</option>
+                        <option value="Grade 3">Grade 3</option>
+                        <option value="Grade 4">Grade 4</option>
+                        <option value="Grade 5">Grade 5</option>
+                        <option value="Grade 6">Grade 6</option>
+                        <option value="Grade 7">Grade 7</option>
+                        <option value="Grade 8">Grade 8</option>
+                        <option value="Grade 9">Grade 9</option>
+                        <option value="Grade 10">Grade 10</option>
+                        <option value="Grade 11">Grade 11</option>
+                        <option value="Grade 12">Grade 12</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-primary">Enroll Student</button>
+            </form>
+
+            <div id="welcome-message"></div>
+
+            <div class="enrolled-students">
+                <h3>📋 Enrolled Students</h3>
+                <div id="students-list">
+                    <p class="empty-message">No students enrolled yet. Fill out the form above.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 1948 Rabia Balkhi Girls High School | District 3, Karte Char, Kabul, Afghanistan</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

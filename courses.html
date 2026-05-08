@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rabia Balkhi | Courses</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-brand">📚 Rabia Balkhi Girls High School</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="profile.html">Profile</a></li>
+            <li><a href="courses.html" class="active">Courses</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <section class="courses-section">
+            <h2>📚 Our Courses</h2>
+            
+            <div class="filter-section">
+                <button class="filter-btn active" data-filter="all">All Grades</button>
+                <button class="filter-btn" data-filter="Grade 1">Grade 1</button>
+                <button class="filter-btn" data-filter="Grade 2">Grade 2</button>
+                <button class="filter-btn" data-filter="Grade 3">Grade 3</button>
+                <button class="filter-btn" data-filter="Grade 4">Grade 4</button>
+                <button class="filter-btn" data-filter="Grade 5">Grade 5</button>
+                <button class="filter-btn" data-filter="Grade 6">Grade 6</button>
+                <button class="filter-btn" data-filter="Grade 7">Grade 7</button>
+                <button class="filter-btn" data-filter="Grade 8">Grade 8</button>
+                <button class="filter-btn" data-filter="Grade 9">Grade 9</button>
+                <button class="filter-btn" data-filter="Grade 10">Grade 10</button>
+                <button class="filter-btn" data-filter="Grade 11">Grade 11</button>
+                <button class="filter-btn" data-filter="Grade 12">Grade 12</button>
+            </div>
+
+            <div id="courses-grid" class="courses-grid"></div>
+
+            <div id="course-details" class="course-details-panel hidden">
+                <h3>📖 Course Details</h3>
+                <div id="details-content"></div>
+                <button id="close-details" class="btn btn-small">Close</button>
+            </div>
+
+            <div class="add-course-form">
+                <h3>➕ Add New Course (Admin Only)</h3>
+                <form id="new-course-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Course Name:</label>
+                            <input type="text" id="course-name" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Instructor:</label>
+                            <input type="text" id="course-instructor" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Grade Level:</label>
+                            <select id="course-grade" required>
+                                <option value="Grade 1">Grade 1</option>
+                                <option value="Grade 2">Grade 2</option>
+                                <option value="Grade 3">Grade 3</option>
+                                <option value="Grade 4">Grade 4</option>
+                                <option value="Grade 5">Grade 5</option>
+                                <option value="Grade 6">Grade 6</option>
+                                <option value="Grade 7">Grade 7</option>
+                                <option value="Grade 8">Grade 8</option>
+                                <option value="Grade 9">Grade 9</option>
+                                <option value="Grade 10">Grade 10</option>
+                                <option value="Grade 11">Grade 11</option>
+                                <option value="Grade 12">Grade 12</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Image URL (optional):</label>
+                            <input type="text" id="course-image" placeholder="https://...">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Description:</label>
+                        <textarea id="course-description" rows="3" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Add Course</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 1948 Rabia Balkhi Girls High School | District 3, Karte Char, Kabul, Afghanistan</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
